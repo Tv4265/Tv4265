@@ -1,16 +1,14 @@
-## Hi there 👋
+# 🤖 System Developer & AI Automation Specialist
 
-<!--
-**Tv4265/Tv4265** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 What I'm Focused On
+- **AI Integration**: Developing custom agents and search logic using Gemini & LLMs.
+- **System Architecture**: Building scalable backends with Python and Serverless PostgreSQL (Neon).
+- **Automation Logic**: Crafting complex data-driven workflows beyond basic tools.
 
-Here are some ideas to get you started:
+### 🛠 Technical Toolbox
+- **Languages:** ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)
+- **AI & Data:** ![Gemini](https://img.shields.io/badge/-Gemini_AI-8E75B2?logo=google&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?logo=postgresql&logoColor=white)
+- **Infrastructure:** ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white) ![Cloudflare](https://img.shields.io/badge/-Cloudflare-F38020?logo=cloudflare&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📈 GitHub Activities
+![Your Metrics](https://github-readme-stats.vercel.app/api?username=Tv4265&show_icons=true&theme=tokyonight&count_private=true)
